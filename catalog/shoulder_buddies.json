@@ -1,0 +1,11 @@
+{
+  "items": [
+    {
+      "id": "none",
+      "name": "No Shoulder Buddies",
+      "type": "shoulder_buddy",
+      "tier": "free",
+      "textureUrl": ""
+    }
+  ]
+}
