@@ -36,6 +36,13 @@
       "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/wings/angelic_wings.png"
     },
     {
+      "id": "demon_wings",
+      "name": "Demon Wings",
+      "type": "wing",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/wings/demon_wings.png"
+    },
+    {
       "id": "moth_wings",
       "name": "Moth Wings",
       "type": "wing",
