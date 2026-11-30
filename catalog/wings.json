@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "id": "none",
+      "name": "No Wings",
+      "type": "wing",
+      "tier": "free",
+      "textureUrl": ""
+    },
+    {
       "id": "amethyst_wings",
       "name": "Amethyst Wings",
       "type": "wing",
@@ -8,12 +15,53 @@
       "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/wings/amethyst_wings.png"
     },
     {
-      "id": "none",
-      "name": "No Wings",
+      "id": "actually_good_wings",
+      "name": "Actually Good Wings",
       "type": "wing",
       "tier": "free",
-      "textureUrl": ""
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/wings/actually_good_wings.png"
+    },
+    {
+      "id": "angel_wings",
+      "name": "Angel Wings",
+      "type": "wing",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/wings/angel_wings.png"
+    },
+    {
+      "id": "angelic_wings",
+      "name": "Angelic Wings",
+      "type": "wing",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/wings/angelic_wings.png"
+    },
+    {
+      "id": "moth_wings",
+      "name": "Moth Wings",
+      "type": "wing",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/wings/moth_wings.png"
+    },
+    {
+      "id": "rainbow_parrot_wings",
+      "name": "Rainbow Parrot Wings",
+      "type": "wing",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/wings/rainbow_parrot_wings.png"
+    },
+    {
+      "id": "white_wings_cape",
+      "name": "White Wings Cape",
+      "type": "wing",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/wings/white_wings_cape.png"
+    },
+    {
+      "id": "crow_wings",
+      "name": "Crow Wings",
+      "type": "wing",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/wings/crow_wings.png"
     }
   ]
 }
-
