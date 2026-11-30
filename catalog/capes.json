@@ -1,6 +1,293 @@
 {
   "items": [
     {
+      "id": "none",
+      "name": "No Cosmetic",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": ""
+    },
+    {
+      "id": "2012_cape",
+      "name": "2012 Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/2012_cape.gif"
+    },
+    {
+      "id": "cosmetic_pack_2",
+      "name": "Cosmetic Pack 2 Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/cosmetic_pack_2.png"
+    },
+    {
+      "id": "5zig_reborn_fire",
+      "name": "5zig Reborn Fire Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/5zig_reborn_fire.gif"
+    },
+    {
+      "id": "adviser_focus",
+      "name": "Adviser Focus Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/adviser_focus.gif"
+    },
+    {
+      "id": "animated_2011_cape",
+      "name": "Animated 2011 Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/animated_2011_cape.gif"
+    },
+    {
+      "id": "aqua_creeper",
+      "name": "Aqua Creeper Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/aqua_creeper.png"
+    },
+    {
+      "id": "astelic_badlion_cape",
+      "name": "Astelic Badlion Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/astelic_badlion_cape.gif"
+    },
+    {
+      "id": "astelic_purple_sky",
+      "name": "Astelic Purple Sky Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/astelic_purple_sky.gif"
+    },
+    {
+      "id": "black_blue_creeper",
+      "name": "Black Blue Creeper Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/black_blue_creeper.png"
+    },
+    {
+      "id": "blue_glitch",
+      "name": "Blue Glitch Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/blue_glitch.gif"
+    },
+    {
+      "id": "discord",
+      "name": "Discord Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/discord.gif"
+    },
+    {
+      "id": "dolphin_sunset_lunar",
+      "name": "Dolphin Sunset Lunar Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/dolphin_sunset_lunar.gif"
+    },
+    {
+      "id": "galaxy",
+      "name": "Galaxy Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/galaxy.png"
+    },
+    {
+      "id": "glitch",
+      "name": "Glitch Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/glitch.gif"
+    },
+    {
+      "id": "glitchvoid",
+      "name": "Glitchvoid Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/glitchvoid.gif"
+    },
+    {
+      "id": "idiol_glitched",
+      "name": "Idiol Glitched Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/idiol_glitched.gif"
+    },
+    {
+      "id": "lightning",
+      "name": "Lightning Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/lightning.gif"
+    },
+    {
+      "id": "lunar_network",
+      "name": "Lunar Network Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/lunar_network.png"
+    },
+    {
+      "id": "lunar_sky_kanji",
+      "name": "Lunar Sky Kanji Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/lunar_sky_kanji.png"
+    },
+    {
+      "id": "magma_hd_blackstone",
+      "name": "Magma Hd Blackstone Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/magma_hd_blackstone.gif"
+    },
+    {
+      "id": "medieval_torn_cape",
+      "name": "Medieval Torn Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/medieval_torn_cape.png"
+    },
+    {
+      "id": "nazgul_cape",
+      "name": "Nazgul Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/nazgul_cape.gif"
+    },
+    {
+      "id": "purple_rain_cape",
+      "name": "Purple Rain Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/purple_rain_cape.gif"
+    },
+    {
+      "id": "rainbowvirus",
+      "name": "Rainbowvirus Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/rainbowvirus.gif"
+    },
+    {
+      "id": "red_glitchstorm_v2",
+      "name": "Red Glitchstorm V2 Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/red_glitchstorm_v2.gif"
+    },
+    {
+      "id": "red_glitchstorm",
+      "name": "Red Glitchstorm Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/red_glitchstorm.gif"
+    },
+    {
+      "id": "redheart",
+      "name": "Redheart Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/redheart.png"
+    },
+    {
+      "id": "sharpness_enchant",
+      "name": "Sharpness Enchant Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/sharpness_enchant.gif"
+    },
+    {
+      "id": "thirtyvirus_code_red",
+      "name": "Thirtyvirus Code Red Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/thirtyvirus_code_red.gif"
+    },
+    {
+      "id": "tiktok_cape_animated",
+      "name": "Tiktok Cape Animated",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/tiktok_cape_animated.gif"
+    },
+    {
+      "id": "tryhard_dragon_cape",
+      "name": "Tryhard Dragon Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/tryhard_dragon_cape.gif"
+    },
+    {
+      "id": "twitch_cape",
+      "name": "Twitch Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/twitch_cape.png"
+    },
+    {
+      "id": "vanilla_extract_cape",
+      "name": "Vanilla Extract Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/vanilla_extract_cape.gif"
+    },
+    {
+      "id": "captainpuffy_rainbow",
+      "name": "Captainpuffy Rainbow Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/captainpuffy_rainbow.gif"
+    },
+    {
+      "id": "cherry_flowers",
+      "name": "Cherry Flowers Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/cherry_flowers.gif"
+    },
+    {
+      "id": "code_red_matrix",
+      "name": "Code Red Matrix Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/code_red_matrix.gif"
+    },
+    {
+      "id": "cpaes_ori",
+      "name": "Cpaes Ori Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/cpaes_ori.png"
+    },
+    {
+      "id": "flowers_in_the_wind",
+      "name": "Flowers In The Wind Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/flowers_in_the_wind.gif"
+    },
+    {
+      "id": "glitchstorm",
+      "name": "Glitchstorm Cape",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/glitchstorm.gif"
+    },
+    {
+      "id": "lizskies_cloak_black",
+      "name": "Lizskies Cloak Black",
+      "type": "cape",
+      "tier": "free",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/lizskies_cloak_black.gif"
+    } 
+     {
       "id": "flame_animated",
       "name": "Flame Animated",
       "type": "cape",
@@ -21,13 +308,5 @@
       "tier": "free",
       "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/galaxy_wave.png"
     },
-    {
-      "id": "none",
-      "name": "No Cosmetic",
-      "type": "cape",
-      "tier": "free",
-      "textureUrl": ""
-    }
   ]
 }
-
