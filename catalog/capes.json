@@ -286,8 +286,8 @@
       "type": "cape",
       "tier": "free",
       "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/lizskies_cloak_black.gif"
-    } 
-     {
+    },
+    {
       "id": "flame_animated",
       "name": "Flame Animated",
       "type": "cape",
@@ -307,6 +307,6 @@
       "type": "cape",
       "tier": "free",
       "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/capes/galaxy_wave.png"
-    },
+    }
   ]
 }
