@@ -1,1 +1,12 @@
+{
+  "items": [
+    {
+      "id": "none",
+      "name": "No Pet",
+      "type": "pet",
+      "tier": "free",
+      "textureUrl": ""
+    }
+  ]
+}
 
