@@ -159,6 +159,18 @@
   "offsetZ": 0.155,
   "scale": 1.0,
   "tiltDeg": 0.0
+   },
+   {
+  "id": "Glacier-Blade-Wings.gif",
+  "name": "Glacier Blade Wing",
+  "type": "wing",
+  "tier": "free",
+  "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/wings/Glacier-Blade-Wings.gif",
+  "offsetX": 0.085,
+  "offsetY": 1.25,
+  "offsetZ": 0.155,
+  "scale": 1.0,
+  "tiltDeg": 0.0
    }
   ]
 }
