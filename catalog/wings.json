@@ -171,6 +171,18 @@
   "offsetZ": 0.155,
   "scale": 1.0,
   "tiltDeg": 0.0
+   },
+   {
+  "id": "Phantom-Frost-Wings.gif",
+  "name": "Phantom Frost Wing",
+  "type": "wing",
+  "tier": "free",
+  "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/wings/Phantom-Frost-Wings.gif",
+  "offsetX": 0.085,
+  "offsetY": 1.25,
+  "offsetZ": 0.155,
+  "scale": 1.0,
+  "tiltDeg": 0.0
    }
   ]
 }
