@@ -2,7 +2,7 @@
   "items": [
     {
       "id": "none",
-      "name": "No Shoulder Buddies",
+      "name": "No Buddies",
       "type": "shoulder_buddy",
       "tier": "free",
       "textureUrl": ""
