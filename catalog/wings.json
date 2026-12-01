@@ -71,8 +71,8 @@
       "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/wings/crow_wings.png"
     },
     {
-      "id": "ender_dragon_wings",
-      "name": "Ender Dragon Wings",
+      "id": "elytra-dragon-wings",
+      "name": "elytra dragon wings",
       "type": "wing",
       "tier": "free",
       "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/wings/ender_dragon_wings.png"
