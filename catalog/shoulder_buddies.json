@@ -6,6 +6,18 @@
       "type": "shoulder_buddy",
       "tier": "free",
       "textureUrl": ""
+    },
+    {
+      "id": "ghost_buddy",
+      "name": "Ghost Buddy",
+      "type": "shoulder_buddy",
+      "tier": "free",
+      "modelUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/buddies/ghost_buddy.bbmodel",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/buddies/ghost_buddy.png",
+      "offsetX": 0.42,
+      "offsetY": 1.48,
+      "offsetZ": -0.05,
+      "scale": 0.65
     }
   ]
 }
