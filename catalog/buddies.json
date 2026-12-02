@@ -1,4 +1,3 @@
-
 {
   "items": [
     {
@@ -16,10 +15,9 @@
       "modelUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/buddies/ghost_buddy.bbmodel",
       "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/buddies/ghost_buddy.png",
       "offsetX": 0.42,
-      "offsetY": 1.48,
+      "offsetY": 1.02,
       "offsetZ": -0.05,
-      "scale": 0.65
+      "scale": 0.72
     }
   ]
 }
-
