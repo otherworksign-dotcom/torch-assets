@@ -8,16 +8,15 @@
       "textureUrl": ""
     },
     {
-      "id": "ghost_buddy",
-      "name": "Ghost Buddy",
+      "id": "cute_ghost",
+      "name": "Cute Ghost",
       "type": "buddy",
       "tier": "free",
-      "modelUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/buddies/ghost_buddy.bbmodel",
-      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/buddies/ghost_buddy.png",
-      "offsetX": 0.42,
-      "offsetY": 1.02,
-      "offsetZ": -0.05,
-      "scale": 0.72
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/buddies/cute-ghost_buddy.gif",
+      "offsetX": 0.54,
+      "offsetY": 1.56,
+      "offsetZ": 0.02,
+      "scale": 0.54
     }
   ]
 }
