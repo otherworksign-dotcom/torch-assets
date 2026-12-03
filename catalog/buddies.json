@@ -14,8 +14,8 @@
       "tier": "free",
       "modelUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/buddies/cute_ghost.bbmodel",
       "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/buddies/cute_ghost.png",
-      "offsetX": -0.46,
-      "offsetY": 1.46,
+      "offsetX": 0.46,
+      "offsetY": 1.44,
       "offsetZ": -0.06,
       "scale": 0.46
     }
