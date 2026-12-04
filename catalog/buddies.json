@@ -90,6 +90,18 @@
       "offsetY": 1.42,
       "offsetZ": -0.05,
       "scale": 0.57
+    },
+    {
+      "id": "fox_buddy",
+      "name": "Fox Buddy",
+      "type": "buddy",
+      "tier": "free",
+      "modelUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/buddies/bbmodel/fox_buddy.bbmodel",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/buddies/png/fox_buddy.png",
+      "offsetX": -0.46,
+      "offsetY": 1.42,
+      "offsetZ": -0.05,
+      "scale": 0.57
     }
   ]
 }
