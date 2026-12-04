@@ -14,10 +14,10 @@
       "tier": "free",
       "modelUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/buddies/bbmodel/cute_ghost.bbmodel",
       "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/buddies/png/cute_ghost.png",
-      "offsetX": -0.45,
-      "offsetY": 1.44,
+      "offsetX": -0.46,
+      "offsetY": 1.43,
       "offsetZ": -0.06,
-      "scale": 0.53
+      "scale": 0.57
     },
     {
       "id": "teddy_buddy",
@@ -26,10 +26,10 @@
       "tier": "free",
       "modelUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/buddies/bbmodel/teddy_buddy.bbmodel",
       "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/buddies/png/teddy_buddy.png",
-      "offsetX": -0.45,
-      "offsetY": 1.43,
+      "offsetX": -0.46,
+      "offsetY": 1.42,
       "offsetZ": -0.05,
-      "scale": 0.53
+      "scale": 0.57
     },
     {
       "id": "bunny_buddy",
@@ -38,10 +38,10 @@
       "tier": "free",
       "modelUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/buddies/bbmodel/bunny_buddy.bbmodel",
       "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/buddies/png/bunny_buddy.png",
-      "offsetX": -0.45,
-      "offsetY": 1.43,
+      "offsetX": -0.46,
+      "offsetY": 1.42,
       "offsetZ": -0.05,
-      "scale": 0.53
+      "scale": 0.57
     },
     {
       "id": "cat_buddy",
@@ -50,11 +50,10 @@
       "tier": "free",
       "modelUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/buddies/bbmodel/cat_buddy.bbmodel",
       "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/buddies/png/cat_buddy.png",
-      "offsetX": -0.45,
-      "offsetY": 1.43,
+      "offsetX": -0.46,
+      "offsetY": 1.42,
       "offsetZ": -0.05,
-      "scale": 0.53
+      "scale": 0.57
     }
-    
   ]
 }
