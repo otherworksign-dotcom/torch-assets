@@ -42,6 +42,19 @@
       "offsetY": 1.43,
       "offsetZ": -0.05,
       "scale": 0.53
+    },
+    {
+      "id": "cat_buddy",
+      "name": "Cat Buddy",
+      "type": "buddy",
+      "tier": "free",
+      "modelUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/buddies/bbmodel/cat_buddy.bbmodel",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/buddies/png/cat_buddy.png",
+      "offsetX": -0.45,
+      "offsetY": 1.43,
+      "offsetZ": -0.05,
+      "scale": 0.53
     }
+    
   ]
 }
