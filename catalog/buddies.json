@@ -66,6 +66,18 @@
       "offsetY": 1.42,
       "offsetZ": -0.05,
       "scale": 0.57
+    },
+    {
+      "id": "knight_buddy",
+      "name": "Knight Buddy",
+      "type": "buddy",
+      "tier": "free",
+      "modelUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/buddies/bbmodel/knight_buddy.bbmodel",
+      "textureUrl": "https://raw.githubusercontent.com/otherworksign-dotcom/torch-assets/main/buddies/png/knight_buddy.png",
+      "offsetX": -0.46,
+      "offsetY": 1.42,
+      "offsetZ": -0.05,
+      "scale": 0.57
     }
   ]
 }
